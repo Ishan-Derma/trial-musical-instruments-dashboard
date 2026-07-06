@@ -1,0 +1,20 @@
+# Data files (these are large and shouldn't usually be committed to Git directly)
+*.parquet
+*.jsonl
+*.csv
+*.ipynb
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+sllmvenv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
